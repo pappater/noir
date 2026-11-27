@@ -1,0 +1,6 @@
+{
+  "name": "Pappater",
+  "description": "Pappater is an independent software studio building StoreSync, ShopCast, and custom digital solutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
