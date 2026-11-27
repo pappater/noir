@@ -1,3 +1,8 @@
+import storesyncImage from '../assets/images/storesync_sculpture_1795682216175.jpg';
+import shopcastImage from '../assets/images/shopcast_cinema_1795682217356.jpg';
+import cribwatchImage from '../assets/images/cribwatch_sentinel_1795794245181.jpg';
+import openLabImage from '../assets/images/pappater_lab_spatial_1795682218630.jpg';
+
 export interface WorkLayer {
   index: string;
   name: string;
@@ -35,7 +40,7 @@ export const STUDIO_WORKS: StudioWork[] = [
     year: '2026',
     githubUrl: 'https://github.com/pappater/StoreSync',
     repoSlug: 'pappater/StoreSync',
-    image: '/src/assets/images/storesync_sculpture_1795682216175.jpg',
+    image: storesyncImage,
     imageAlt: 'Monochrome architectural titanium cubes suspended over stone',
     thesis:
       'When web storefronts, physical point-of-sale registers, and external marketplaces mutate stock concurrently, naive polling drifts and oversells.',
@@ -90,7 +95,7 @@ export const STUDIO_WORKS: StudioWork[] = [
     year: '2026',
     githubUrl: 'https://github.com/pappater/ShopCast',
     repoSlug: 'pappater/ShopCast',
-    image: '/src/assets/images/shopcast_cinema_1795682217356.jpg',
+    image: shopcastImage,
     imageAlt: 'Monochrome editorial cinema lens resting on sculpted stone',
     thesis:
       'Conventional livestreams scatter viewers out to external tabs, breaking momentum at the exact second a product is revealed.',
@@ -145,7 +150,7 @@ export const STUDIO_WORKS: StudioWork[] = [
     year: '2026',
     githubUrl: 'https://github.com/pappater/CribWatch',
     repoSlug: 'pappater/CribWatch',
-    image: '/src/assets/images/cribwatch_sentinel_1795794245181.jpg',
+    image: cribwatchImage,
     imageAlt: 'Monochrome matte black acoustic dome nested inside concentric alabaster stone rings',
     thesis:
       'Traditional monitors either flood caregivers with false noise alarms or upload continuous nursery streams to distant third-party clouds.',
@@ -200,7 +205,7 @@ export const STUDIO_WORKS: StudioWork[] = [
     year: '2026',
     githubUrl: 'https://github.com/pappater',
     repoSlug: 'github.com/pappater',
-    image: '/src/assets/images/pappater_lab_spatial_1795682218630.jpg',
+    image: openLabImage,
     imageAlt: 'Monochrome kinetic porcelain discs balanced in equilibrium',
     thesis:
       'Software conglomerates dilute sharp ideas under layers of ceremony. Small, focused systems deserve sculptural craft.',

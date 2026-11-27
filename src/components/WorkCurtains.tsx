@@ -404,6 +404,8 @@ export const WorkCurtains: React.FC<WorkCurtainsProps> = ({ typeVoice }) => {
               <span aria-hidden="true">·</span>
               <span>github.com/pappater</span>
               <span aria-hidden="true">·</span>
+              <span>pappater.github.io/noir</span>
+              <span aria-hidden="true">·</span>
             </div>
           ))}
         </div>
